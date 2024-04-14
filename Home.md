@@ -14,5 +14,5 @@ Found a bug, mistake, or have an idea for improvement? Open an issue on [our Git
 
 Ready to maximize your savings with Lunar? Try Lunar Plan Advisor today! 🚀
 
-<a href="https://www.buymeacoffee.com/romietis00z" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width=""></a>
+<a href="https://www.buymeacoffee.com/romietis00z" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="" style="border-radius: 10px;"></a>
 
