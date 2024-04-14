@@ -1,5 +1,7 @@
 # Welcome to Lunar Plan Advisor!
 
+*Currently only for Lunar Denmark*
+
 Are you looking to make the most of your savings with Lunar? Our tool helps you find the most profitable plan based on your savings goals. With Lunar's paid plans, you earn positive interest on your accounts, regardless of the amount.
 
 But how do you know which plan is best for you? Lunar's [interest rate calculator](https://www.lunar.app/en/personal/positive-interest-rate-lunar) can show you what you can earn with different amounts and plans. However, it doesn't tell you which plan will give you the most profit after fees.
